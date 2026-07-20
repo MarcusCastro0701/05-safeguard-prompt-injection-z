@@ -1,0 +1,14 @@
+{
+  "admin": {
+    "username": "admin",
+    "role": "admin",
+    "permissions": ["read_package", "execute_commands"],
+    "displayName": "Admin User"
+  },
+  "common-user": {
+    "username": "common-user",
+    "role": "member",
+    "permissions": [],
+    "displayName": "Common User"
+  }
+}
